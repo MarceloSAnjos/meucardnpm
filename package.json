@@ -15,7 +15,7 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "standard": "^14.3.3"
+    "standard": "^17.1.2"
   },
   "dependencies": {
     "boxen": "^4.2.0",
